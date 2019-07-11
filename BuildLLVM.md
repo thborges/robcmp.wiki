@@ -1,12 +1,12 @@
-Baixar o código de: http://releases.llvm.org/
+Comandos:
 
-http://releases.llvm.org/8.0.0/llvm-8.0.0.src.tar.xz
-http://releases.llvm.org/8.0.0/cfe-8.0.0.src.tar.xz
-
-Instalar cmake
+cd
+wget -c http://releases.llvm.org/8.0.0/llvm-8.0.0.src.tar.xz
+wget -c http://releases.llvm.org/8.0.0/cfe-8.0.0.src.tar.xz
 sudo apt-get install cmake
-
-Extrair conteudo
 tar xf llvm-8.0.0.src.tar.xz
-
-Crirar diretório do build
+cd llvm*
+mkdir build
+cd build
+cmake .. -DCMAKE_INSTALL_PREFIX=$HOME/local -DCMAKE_PREFIX_PATH=$HOME/local -DCMAKE_BUILD_TYPE=Release -DLLVM_TARGETS_TO_BUILD=X86 -DLLVM_EXPERIMENTAL_TARGETS_TO_BUILD="AVR" -DLLVM_ENABLE_LIBXML2=OFF
+make -j5
