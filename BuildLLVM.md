@@ -1,6 +1,6 @@
 Comandos:
 
-sudo apt-get install cmake
+sudo apt-get install cmake gcc-avr avr-libc
 
 cd
 
