@@ -1,6 +1,6 @@
 Comandos:
 
-sudo apt-get install cmake gcc-avr avr-libc
+sudo apt-get install cmake gcc-avr avr-libc avrdude
 
 cd
 
