@@ -1,10 +1,11 @@
+```c
 ArrayElements
 	ArrayElements();
 	vector <ArrayElement> elements
 	append (ArrayElement& e)
 
-	getArraySize	 ()
-	getStructSize	 ()
+	getArraySize()
+	getStructSize()
 	getElementCount  (int position)
 	getStructElement (int position)
 	getArrayType()
@@ -13,75 +14,75 @@ AttachInterrupt
 	AttachInterrupt(int port, string name, int event)
 
 BinaryOp
-	BinaryOp (Node *l, int op, Node *r)
-	accept (Visitor &v)
-	getOperator ()
+	BinaryOp(Node *l, int op, Node *r)
+	accept(Visitor &v)
+	getOperator()
 
 Capsule
-	Capsule (Node *n)
+	Capsule(Node *n)
 
 CmpOp
-	CmpOp (Node *l, int op, Node *r)
-	accept (Visitor &v)
-	getOperator ()
+	CmpOp(Node *l, int op, Node *r)
+	accept(Visitor &v)
+	getOperator()
 
 Coercion
-	Convert (Value *v, Type *destty, BasicBlock *block, bool unsig = false)
+	Convert(Value *v, Type *destty, BasicBlock *block, bool unsig = false)
 
 Delay
-	Delay (Node *mseg)
-	accept (Visitor &v)
+	Delay(Node *mseg)
+	accept(Visitor &v)
 
 Float
-	Float (float n)
+	Float(float n)
 
 FunctionCall
-	FunctionCall (string name)
+	FunctionCall(string name)
 
 FunctionDecl
-	FunctionDecl (string name, Node *stmts)
+	FunctionDecl(string name, Node *stmts)
 
 	bool isFunctionDecl()
 
 If
-	If (Node *e, Node *tst, Node *est)
-	accept (Visitor& v)
+	If(Node *e, Node *tst, Node *est)
+	accept(Visitor& v)
 
 InPort
-	InPort (const char *p)
+	InPort(const char *p)
 
 Int8
-	Int8 (char n)
-	getNumber ()
-	accept (Visitor &v)
+	Int8(char n)
+	getNumber()
+	accept(Visitor &v)
 
 Int16
-	Int16 (short n)
-	getNumber ()
-	accept (Visitor &v)
+	Int16(short n)
+	getNumber()
+	accept(Visitor &v)
 	
 Int32
-	Int32 (int n)
-	getNumber ( )
-	accept (Visitor &v);
+	Int32(int n)
+	getNumber( )
+	accept(Visitor &v);
 
 Load
-	Load (const char *i)
-	getIdent ()
-	accept (Visitor& v)
+	Load(const char *i)
+	getIdent()
+	accept(Visitor& v)
 
 LoadMatrix
-	LoadMatrix (const char *i, int pos_1, int pos_2)
+	LoadMatrix(const char *i, int pos_1, int pos_2)
 
 LoadVector
-	LoadVector (const char *i, int pos)
+	LoadVector(const char *i, int pos)
 
 Matrix
-	Matrix (const char *n, MatrixElements *me)
+	Matrix(const char *n, MatrixElements *me)
 
 Node
 	isFunctionDecl()
-	Node ()
+	Node()
 	vector <Node*> const& children()
 	acceot (visitor &)
 
@@ -120,4 +121,4 @@ Vector
 
 While
 	While (Node *e, Node *stms)
-	accept (Visitor& v)
+	accept (Visitor& v)```
